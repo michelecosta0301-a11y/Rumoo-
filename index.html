@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rumo · Finanças</title>
+  <meta name="description" content="Gestão financeira pessoal: receitas, despesas, cartões, metas e planejamento.">
+  <meta name="theme-color" content="#f5f6fa">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Rumo">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="app.css">
+  <script>
+    // aplica o tema antes de desenhar a tela (evita "piscar")
+    (function () { var d = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches; document.documentElement.dataset.theme = d ? 'dark' : 'light'; })();
+  </script>
+</head>
+<body>
+  <div id="app"><div class="fatal muted">Carregando…</div></div>
+  <noscript>Este aplicativo precisa de JavaScript ativado.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
